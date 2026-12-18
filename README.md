@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Joseph 👋 
+# Hi, I'm Joseph 👋
 
 **Computer Science @ NUS** · **Software Engineering Intern @ Amaris AI**
 
