@@ -2,7 +2,7 @@
 
 # Hi, I'm Joseph 👋
 
-**Computer Science @ NUS** · **Software Engineering Intern @ Amaris AI**
+**Computer Science @ NUS** · **Software Engineering Intern @ Amaris AI** 
 
 <br>
 
